@@ -1,4 +1,3 @@
-```markdown
 # Day 3 - Prompt Engineering Basics
 
 Prompt engineering means giving GitHub Copilot clear instructions and enough context so it can generate more relevant and useful code.
@@ -86,4 +85,3 @@ def calculateDiscount(price, discount):
 ```
 
 * Being specific about the framework, inputs, and scenarios leads to more useful, comprehensive tests.
-```
